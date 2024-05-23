@@ -3,7 +3,7 @@
 
 2. Various Theme was available on below  
 **http://jekyllthemes.org**  
-**Ruby and Bundler are necessary for this job**
+***Ruby and Bundler are necessary for this job**
 
 3. Installing and executing Downloaded bundle  
 $ cd ${Downloaded_bundle_location}
