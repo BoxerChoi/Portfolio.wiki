@@ -2,7 +2,7 @@
 $ ssh-keygen -t rsa -C "sh20151889@gmail.com" -f "Portfolio"  
 $ ssh-keygen -t rsa -C "sh20151889@gmail.com" -f "Coffee-Break"  
 
-### **2. Add Ssh-key through Git bash shell**
+### **2. Add ssh-key through Git bash shell**
 $ ssh-add /c/Users/mkchoi/.ssh/Portfolio  
 $ ssh-add /c/Users/mkchoi/.ssh/Coffee-Break  
 
